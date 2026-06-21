@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pandangan Hadis Terhadap Hewan - E-Book</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f4f6f4;
+        }
+        header {
+            background-color: #0f4c3a;
+            color: #ffffff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        .logo-title h1 {
+            font-size: 1.5rem;
+            color: #dfb76c;
+        }
+        .logo-title p {
+            font-size: 0.85rem;
+            color: #e0e0e0;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        .nav-item {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background-color: #14634f;
+            color: white;
+            padding: 10px 15px;
+            font-size: 0.95rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .dropbtn:hover {
+            background-color: #dfb76c;
+            color: #0f4c3a;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: #ffffff;
+            min-width: 280px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .dropdown-content a {
+            color: #333333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f8f5;
+            color: #0f4c3a;
+        }
+        .nav-item:hover .dropdown-content {
+            display: block;
+        }
+        .main-container {
+            flex: 1;
+            display: flex;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-title">
+            <h1>PANDANGAN HADIS TERHADAP HEWAN</h1>
+            <p>Nilai Rahmah, Ihsan, dan Keadilan dalam Islam</p>
+        </div>
+        <nav>
+            <button class="dropbtn" onclick="document.getElementById('content-frame').src='cover.html'">Home</button>
+            
+            <div class="nav-item">
+                <button class="dropbtn">Materi E-Book ▾</button>
+                <div class="dropdown-content">
+                    <a href="bab1.html" target="content-frame"><b>BAB 1:</b> Konsep Rahmah terhadap Hewan</a>
+                    <a href="bab2.html" target="content-frame"><b>BAB 2:</b> Larangan Kekerasan & Kezaliman</a>
+                    <a href="bab3.html" target="content-frame"><b>BAB 3:</b> Prinsip Ihsan dalam Perlakuan</a>
+                    <a href="bab4.html" target="content-frame"><b>BAB 4:</b> Keadilan dan Hak Hewan</a>
+                    <a href="bab5.html" target="content-frame"><b>BAB 5:</b> Perlindungan Ikatan Biologis & Psikologis</a>
+                    <a href="pustaka_profil.html" target="content-frame"><b>Lainnya:</b> Daftar Pustaka & Profil</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <button class="dropbtn">Review Website ▾</button>
+                <div class="dropdown-content">
+                    <a href="review1.pdf" target="content-frame"><b>Review 1:</b> Analisis Website Bagian I</a>
+                    <a href="review2.pdf" target="content-frame"><b>Review 2:</b> Analisis Website Bagian II</a>
+                    <a href="review3.pdf" target="content-frame"><b>Review 3:</b> Analisis Website Bagian III</a>
+                    <a href="review4.pdf" target="content-frame"><b>Review 4:</b> Analisis Website Bagian IV</a>
+                    <a href="review5.pdf" target="content-frame"><b>Review 5:</b> Analisis Website Bagian V</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <iframe name="content-frame" id="content-frame" src="cover.html"></iframe>
+    </div>
+
+</body>
+</html>
